@@ -38,7 +38,7 @@ a { color: var(--accent); }
 }
 .welcome img { border-radius: 26px; }
 .welcome h1 { margin: 12px 0 0; font-size: 34px; line-height: 1.2; }
-.welcome p { margin: 0; color: var(--muted); }
+.welcome p { margin: 0; color: var(--muted); text-wrap: balance; }
 .page { max-width: 680px; margin: 0 auto; padding: 32px 24px 64px; }
 .page h1 { font-size: 30px; line-height: 1.25; }
 .page h2 { margin-top: 40px; font-size: 21px; }
